@@ -1,0 +1,79 @@
+{
+  "etichetta": "Scuola secondaria di primo grado · IC Tivoli IV «Vincenzo Pacifici» · 2026/27",
+  "titolo": "Geo-Epica della Valle dell'Aniene",
+  "introduzione": "Un laboratorio di geoeducazione per tre classi prime che intreccia epica e geografia. I racconti degli eroi diventano un modo per guardare il paesaggio della Valle dell'Aniene e del territorio tiburtino: le rocce, l'acqua, i luoghi abitati. Il progetto è realizzato con Un Mondo nel Cuore APS.",
+  "scheda": [
+    {
+      "voce": "Per chi",
+      "testo": "Tre classi prime della scuola secondaria di primo grado"
+    },
+    {
+      "voce": "Con chi",
+      "testo": "La prof.ssa Valeria Roggi cura la parte di epica, io quella di geografia come responsabile scientifica per Un Mondo nel Cuore APS"
+    },
+    {
+      "voce": "Inizio",
+      "testo": "12 novembre 2026"
+    },
+    {
+      "voce": "Territorio",
+      "testo": "Tivoli e la Valle dell'Aniene"
+    }
+  ],
+  "tappe": [
+    {
+      "titolo": "L'epica incontra la geografia",
+      "testo": "Si parte dai testi epici: viaggi, eroi e luoghi diventano domande sul paesaggio."
+    },
+    {
+      "titolo": "Leggere il paesaggio",
+      "testo": "Impariamo a osservare un paesaggio e a riconoscerne gli elementi naturali e umani."
+    },
+    {
+      "titolo": "Acqua e pietra: il viaggio di una goccia",
+      "testo": "Con esperimenti in classe scopriamo come l'acqua scioglie, trasporta e deposita. Nel «travertino nel bicchiere» vediamo nascere la roccia di Tivoli, e con le cartine del pH confrontiamo acque diverse."
+    },
+    {
+      "titolo": "Uscire sul territorio",
+      "testo": "Un'uscita per ritrovare dal vivo quello che abbiamo studiato in classe."
+    },
+    {
+      "titolo": "Rielaborare e restituire",
+      "testo": "Le classi mettono insieme epica e geografia in un lavoro finale costruito insieme e presentato alla scuola."
+    }
+  ],
+  "perche": "Unire una materia letteraria e una scientifica aiuta i ragazzi a capire che il paesaggio si può raccontare oltre che studiare. E toccare con mano il travertino, la pietra delle loro case e dei loro monumenti, rende la geologia qualcosa che li riguarda da vicino.",
+  "video": [
+    {
+      "file": "/video/geo-epica-travertino.mp4",
+      "copertina": "/foto/geo-epica-travertino-poster.jpg",
+      "titolo": "Esperimento: il travertino nel bicchiere"
+    }
+  ],
+  "foto": [
+    {
+      "immagine": "/foto/geo-epica-esperimento-travertino.jpg",
+      "didascalia": "Il travertino nel bicchiere"
+    },
+    {
+      "immagine": "/foto/geo-epica-incontro-2.jpg",
+      "didascalia": "Incontro 2 · Acqua e pietra: il viaggio di una goccia"
+    },
+    {
+      "immagine": "/foto/geo-epica-materiali.jpg",
+      "didascalia": "Rocce, acque e materiali per gli esperimenti"
+    },
+    {
+      "immagine": "/foto/geo-epica-ph.jpg",
+      "didascalia": "Misurare il pH delle acque"
+    },
+    {
+      "immagine": "/foto/geo-epica-lavagna.jpg",
+      "didascalia": "I risultati alla lavagna"
+    },
+    {
+      "immagine": "/foto/geo-epica-banco.jpg",
+      "didascalia": "Il banco degli esperimenti"
+    }
+  ]
+}

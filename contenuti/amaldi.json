@@ -1,0 +1,113 @@
+{
+  "etichetta": "PCTO · Liceo Amaldi, Roma · anno scolastico 2026/27",
+  "titolo": "Geopaesaggi di prossimità",
+  "introduzione": "Un PCTO di geoeducazione per gli studenti del Liceo Amaldi di Roma, dedicato al Cratere di Castiglione e all'area di Gabii, a due passi dalla scuola. Come in un'indagine, i ragazzi esaminano reperti, carte e foto aeree, formulano ipotesi su cosa è successo in questo luogo e le verificano sul campo.",
+  "scheda": [
+    {
+      "voce": "Per chi",
+      "testo": "Studenti delle classi III, IV e V"
+    },
+    {
+      "voce": "Formato",
+      "testo": "Percorso per le competenze trasversali e l'orientamento (PCTO), in orario pomeridiano"
+    },
+    {
+      "voce": "Luogo",
+      "testo": "Cratere di Castiglione e area archeologica di Gabii"
+    },
+    {
+      "voce": "Uscita sul campo",
+      "testo": "Sabato 30 gennaio 2027"
+    },
+    {
+      "voce": "Strumenti",
+      "testo": "Fascicoli di indagine, campioni di roccia, carte disegnate a mano, mappa digitale condivisa"
+    }
+  ],
+  "tappe": [
+    {
+      "titolo": "Il caso da risolvere",
+      "testo": "Un escape game: «che cosa è successo in questo luogo?». Quattro gruppi, quattro lenti (vulcanismo e materiali, ambiente ed ecosistemi, archeologia, comunità e territorio), e nessuno può risolvere il caso da solo."
+    },
+    {
+      "titolo": "Indagare sui reperti",
+      "testo": "Ogni gruppo lavora sul suo fascicolo: un campione di tufo, foto aeree, carte storiche e archeologiche, dati ambientali. Poi mette in comune le scoperte sulla mappa alla LIM."
+    },
+    {
+      "titolo": "Formulare ipotesi",
+      "testo": "Le classi scrivono che cosa si aspettano di vedere sul campo se hanno ragione: tufo, forma della conca, tracce della bonifica, resti dell'antica città."
+    },
+    {
+      "titolo": "Disegnare la carta",
+      "testo": "Gli studenti disegnano a mano la loro carta del cratere con una legenda comune, poi la trasformano in una base cartografica digitale condivisa, livello per livello."
+    },
+    {
+      "titolo": "Verificare sul campo",
+      "testo": "L'uscita al Cratere di Castiglione per controllare le ipotesi dal vivo e completare la mappa."
+    }
+  ],
+  "perche": "Il percorso nasce da un progetto di ricerca su geoeducazione e mappatura partecipativa. Lavorare su un luogo vicino alla scuola mostra ai ragazzi che il patrimonio geologico e archeologico è anche nel loro quartiere. Alla fine valutiamo insieme cosa ha funzionato e perché, per costruire un'edizione 2027 ancora più utile.",
+  "video": [],
+  "foto": [
+    {
+      "immagine": "/foto/amaldi-gruppi-al-lavoro.jpg",
+      "didascalia": "I gruppi al lavoro sui fascicoli di indagine"
+    },
+    {
+      "immagine": "/foto/amaldi-gruppo-ambiente.jpg",
+      "didascalia": "Lente B: ambiente ed ecosistemi, tra foto aeree e carotaggi"
+    },
+    {
+      "immagine": "/foto/amaldi-gruppo-tufo.jpg",
+      "didascalia": "Lente A: il campione di tufo e le forme vulcaniche"
+    },
+    {
+      "immagine": "/foto/amaldi-gruppo-archeologia.jpg",
+      "didascalia": "Lente C: la carta archeologica di Gabii"
+    },
+    {
+      "immagine": "/foto/amaldi-confronto.jpg",
+      "didascalia": "Confronto tra gruppi sulla mappa condivisa"
+    },
+    {
+      "immagine": "/foto/amaldi-laboratorio.jpg",
+      "didascalia": "Dalla carta a mano al computer"
+    },
+    {
+      "immagine": "/foto/amaldi-indagine.jpg",
+      "didascalia": "Indagine nei fascicoli, con il timer alla LIM"
+    },
+    {
+      "immagine": "/foto/amaldi-mappa-alla-lim.jpg",
+      "didascalia": "Il laboratorio durante l'indagine"
+    },
+    {
+      "immagine": "/foto/amaldi-escape-game.jpg",
+      "didascalia": "L'escape game: quattro lenti per un unico caso"
+    },
+    {
+      "immagine": "/foto/amaldi-fascicoli.jpg",
+      "didascalia": "I fascicoli di indagine e il campione di tufo"
+    },
+    {
+      "immagine": "/foto/amaldi-quadro-comune.jpg",
+      "didascalia": "Il quadro comune: ogni gruppo segna sulla foto aerea con il suo colore"
+    },
+    {
+      "immagine": "/foto/amaldi-ipotesi.jpg",
+      "didascalia": "Le ipotesi da verificare sul campo"
+    },
+    {
+      "immagine": "/foto/amaldi-carta-a-mano.jpg",
+      "didascalia": "La carta del Cratere di Castiglione disegnata a mano"
+    },
+    {
+      "immagine": "/foto/amaldi-base-cartografica.jpg",
+      "didascalia": "Dalla carta a mano alla base cartografica digitale"
+    },
+    {
+      "immagine": "/foto/amaldi-mappa-condivisa.jpg",
+      "didascalia": "La mappa condivisa del cratere"
+    }
+  ]
+}
