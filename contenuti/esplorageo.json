@@ -19,13 +19,13 @@
     },
     {
       "durata": "20+ ore",
-      "per_chi": "Secondaria di secondo grado, classi III–V (PCTO)",
+      "per_chi": "Secondaria di secondo grado, classi III–V (percorso Formazione Scuola Lavoro - FSL)",
       "include": "Paesaggio, mappatura digitale, lavoro sul campo, restituzione pubblica"
     }
   ],
   "nota_percorsi": "Ogni percorso passa per quattro momenti: **guardare** il paesaggio in classe, **uscire** sul posto, **rielaborare** in mappe e racconti, **restituire** il lavoro a famiglie e quartiere. Costi e calendario su richiesta.",
   "corsi_ed_eventi": "Corsi di geografia per adulti nelle università popolari, con cartografie, laboratori ed escursioni; serate ed eventi aperti al pubblico sul patrimonio geologico, come la GeoNight e il Geodiversity Day.",
-  "partner": "Liceo Amaldi di Roma · IC Tivoli IV «Vincenzo Pacifici» · Un Mondo nel Cuore APS · LUIG – Libera Università Igino Giordani",
+  "partner": "I.I.S. «Edoardo Amaldi», Roma · IC Tivoli IV «Vincenzo Pacifici» · Un Mondo nel Cuore APS · LUIG – Libera Università Igino Giordani",
   "attivita": [
     {
       "luogo": "Gabii, Roma",
@@ -40,8 +40,8 @@
       "immagine": ""
     },
     {
-      "luogo": "Liceo Amaldi, Roma",
-      "titolo": "PCTO di geoeducazione",
+      "luogo": "I.I.S. «Edoardo Amaldi», Roma",
+      "titolo": "Percorso FSL (formazione scuola-lavoro) di geoeducazione",
       "testo": "Laboratori su paesaggio e mappatura partecipativa, uscita sul campo e restituzione curata dagli studenti.",
       "immagine": ""
     },
