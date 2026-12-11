@@ -1,15 +1,19 @@
 {
-  "etichetta": "PCTO · Liceo Amaldi, Roma · anno scolastico 2026/27",
+  "etichetta": "Formazione scuola-lavoro · I.I.S. «Edoardo Amaldi», Roma · 2026/27",
   "titolo": "Geopaesaggi di prossimità",
-  "introduzione": "Un PCTO di geoeducazione per gli studenti del Liceo Amaldi di Roma, dedicato al Cratere di Castiglione e all'area di Gabii, a due passi dalla scuola. Come in un'indagine, i ragazzi esaminano reperti, carte e foto aeree, formulano ipotesi su cosa è successo in questo luogo e le verificano sul campo.",
+  "introduzione": "Un percorso di formazione scuola-lavoro (FSL) di geoeducazione per gli studenti dell'I.I.S. «Edoardo Amaldi» – Liceo Scientifico, Linguistico e Classico di Roma, dedicato al Cratere di Castiglione e all'area di Gabii, a due passi dalla scuola. Come in un'indagine, i ragazzi esaminano reperti, carte e foto aeree, formulano ipotesi su cosa è successo in questo luogo e le verificano sul campo.",
   "scheda": [
+    {
+      "voce": "Scuola",
+      "testo": "I.I.S. «Edoardo Amaldi» – Liceo Scientifico, Linguistico e Classico, Roma"
+    },
     {
       "voce": "Per chi",
       "testo": "Studenti delle classi III, IV e V"
     },
     {
       "voce": "Formato",
-      "testo": "Percorso per le competenze trasversali e l'orientamento (PCTO), in orario pomeridiano"
+      "testo": "Percorso di formazione scuola-lavoro (FSL), in orario pomeridiano"
     },
     {
       "voce": "Luogo",
